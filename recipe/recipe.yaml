@@ -29,7 +29,7 @@ requirements:
     - make
     - meson
     - ninja
-    - pkg-config
+    - pkgconf
   host:
     - cfg ${{ cfg_version }}.*
     - cm ${{ cm_version }}.*
@@ -55,9 +55,9 @@ tests:
         - fd/Fd.h
   - requirements:
       run:
-        - pkg-config
+        - pkgconf
     script:
-      - pkg-config --print-errors --exact-version "${{ version }}" fd
+      - pkgconf --print-errors --exact-version "${{ version }}" fd
 
 about:
   summary: Frame distribution library
